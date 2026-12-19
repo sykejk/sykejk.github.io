@@ -11,7 +11,7 @@ Sikio is an app for reading and listening to your own books: audiobooks, ebooks,
 
 ## The short version
 
-- Sikio has no account, no advertising and no analytics of its own. The publisher of Sikio receives nothing about you or your books.
+- Sikio has no account, no advertising and no analytics of its own. The publisher of Sikio receives nothing about you or your books, unless you write to them yourself.
 - Your books, reading places, highlights, notes, bookmarks, words, journal and listening history stay on your phone, unless you choose to send them somewhere (your own sync folder, your own server, a backup file, a file you export).
 - Some features use Google software that may send Google basic usage information. They are listed below, with what each does.
 
@@ -38,6 +38,7 @@ Only in these cases, and only when you use the feature:
 - **Casting.** If you cast a book to a Chromecast, the phone streams the book to that device on your home network. Casting uses Google's Cast software (see below).
 - **Your watch.** If you copy a book to a Wear OS watch, the book and your listening place go to your watch through Google Play services.
 - **Sending files from a computer and calibre.** These open a connection on your home network only while their screen is open.
+- **Feedback.** If you choose "Send feedback", Sikio opens your own email app with a message to the publisher. Only Sikio's version, the Android version and the phone's model are filled in. Nothing is sent unless you send the email yourself, and you can change or delete anything in it first.
 
 Sikio never sells, rents or shares your information with anyone.
 
