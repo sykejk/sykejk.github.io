@@ -29,7 +29,7 @@ Sikio reads your book files where they are and does not change them. Android's o
 
 ## When information leaves your phone
 
-Only in these cases, and only when you use the feature:
+Only in these cases, and, apart from checking for updates of Sikio, only when you use the feature:
 
 - **Your own folders and servers.** Sikio connects to the folders, WebDAV, SMB, FTP, SFTP, Audiobookshelf, OPDS, calibre and KOReader sync servers you add, using the sign-in details you give it. If you sign in to an Audiobookshelf server with OpenID, that happens in your browser on the page your server names; Sikio gets only the sign-in your server gives it, not your password.
 - **Sync.** If you turn sync on, your reading and listening places, highlights, notes on them and bookmarks, with the books' titles and your phone's model name, are written to a sync file in the folder or server you choose. A KOReader sync server is sent your place in each book you read, a code that identifies the book, and a name for your device that includes its model.
@@ -41,6 +41,7 @@ Only in these cases, and only when you use the feature:
 - **Casting.** If you cast a book to a Chromecast, the phone streams the book to that device on your home network. Casting uses Google's Cast software (see below).
 - **Your watch.** If you copy a book to a Wear OS watch, the book and your listening place go to your watch through Google Play services.
 - **Sending files from a computer and calibre.** These open a connection on your home network only while their screen is open. calibre is told your phone's model, which books it sent you before and, if you fill in columns for them, which you finished and when you last read them.
+- **Updates of Sikio.** Only in the version you download from Sikio's own address, not the one from Google Play: when you open it, again after some hours if you keep using it, and when you tap "Check for updates", Sikio asks that address (updates.medisworld.com) whether there is a newer version, and downloads it if you choose Install. It sends nothing about you, your phone or your books. As with any web page, the server sees your internet address; it runs on Cloudflare's network.
 - **Feedback.** If you choose "Send feedback", Sikio opens your own email app with a message to the publisher. Only Sikio's version, the Android version and the phone's model are filled in. Nothing is sent unless you send the email yourself, and you can change or delete anything in it first.
 
 Sikio never sells, rents or shares your information with anyone.
@@ -60,6 +61,7 @@ Sikio asks for a permission only when you turn on the feature that needs it:
 - **Notifications**: to show the player and the progress of long tasks, and to tell you about new books by authors you follow or new issues of a series.
 - **Local network**: to reach your own servers, Chromecast and computers at home.
 - **Sleep data (Health Connect)**: read only, to mark where you fell asleep in an audiobook. Sikio never writes health data and never sends it anywhere.
+- **Install unknown apps** (only in the version you download from Sikio's own address): to install an update of Sikio after you choose Install.
 
 You can turn each of these off in Android's settings at any time.
 
